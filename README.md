@@ -39,12 +39,7 @@
 
 ###
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ihtesham510/ihtesham510/output/github-contribution-grid-snake-dark.svg" />
-    <img data-importer="snake" alt="Snake animation eating my contributions" src="https://raw.githubusercontent.com/ihtesham510/ihtesham510/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
+<img data-importer="snake" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/snake-output/snake.svg" alt="Snake animation" />
 
 ###
 
